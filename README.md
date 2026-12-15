@@ -9,7 +9,7 @@ The descriptions are original summaries, not copied text.
 ## Install
 
 ```bash
-hermes skills install ponzgpt/mental-models-toolkit/skills/mental-model-selector
+hermes skills install javierponz/mental-models-toolkit/skills/mental-model-selector
 ```
 
 Then see [docs/vault-and-hermes.md](docs/vault-and-hermes.md) for vault layout and prompts, and [docs/examples.md](docs/examples.md) for worked decisions. Every model also exists as an Obsidian-ready card in [`cards/`](cards/).

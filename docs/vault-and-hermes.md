@@ -3,7 +3,7 @@
 ## Install
 
 ```bash
-hermes skills install ponzgpt/mental-models-toolkit/skills/mental-model-selector
+hermes skills install javierponz/mental-models-toolkit/skills/mental-model-selector
 ```
 
 The skill carries its own copy of the index (`references/mental_models_index.json`), so it works without cloning the repo.
